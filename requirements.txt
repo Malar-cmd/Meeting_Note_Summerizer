@@ -1,3 +1,8 @@
 langgraph 
 langchain-groq 
 langchain-core
+chromadb 
+langchain-chroma
+sentence-transformers 
+langchain-community 
+langchain-huggingface
