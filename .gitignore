@@ -1,3 +1,9 @@
 .env
 __pycache__/
 .ipynb_checkpoints/
+# ChromaDB vector store
+chroma/
+chroma_db_storage/
+vector_db/
+*.parquet
+*.bin
